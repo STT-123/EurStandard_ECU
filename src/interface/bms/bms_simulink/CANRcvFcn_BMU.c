@@ -1,11 +1,15 @@
 /*
+ * Sponsored License - for use in support of a program or activity
+ * sponsored by MathWorks.  Not for government, commercial or other
+ * non-sponsored organizational use.
+ *
  * File: CANRcvFcn_BMU.c
  *
  * Code generated for Simulink model 'CANRcvFcn_BMU'.
  *
- * Model version                  : 5.14
- * Simulink Coder version         : 25.2 (R2025b) 28-Jul-2025
- * C/C++ source code generated on : Wed Apr 15 15:41:57 2026
+ * Model version                  : 7.4
+ * Simulink Coder version         : 26.2 (R2026b) 22-May-2026
+ * C/C++ source code generated on : Fri Dec  4 14:27:25 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: NXP->Cortex-M4
@@ -14,6 +18,7 @@
  */
 
 #include "CANRcvFcn_BMU.h"
+#include <math.h>
 #include "CANRcvFcn_BMU_types.h"
 #include "rtwtypes.h"
 #include "CANRcvFcn_BMU_private.h"
@@ -41,11 +46,12 @@ uint16_T DAq_version[15];              /* '<S2>/Data Type Conversion1' */
 /* Model step function */
 void CANRcvFcn_BMU_step(void)
 {
+  real_T tmp;
   uint32_T data_index;
   uint32_T port_index;
   uint32_T port_len;
   uint32_T qY;
-  uint16_T rtb_TmpSignalConversionAtSFunct[75];
+  uint16_T rtb_TmpSignalConversionAtSFunct[105];
   uint16_T CFunction1;
   uint16_T CFunction10;
   uint16_T CFunction11;
@@ -68,16 +74,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E4' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985169 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -103,14 +102,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -150,16 +142,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E2' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985170 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510D2 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -185,14 +170,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -232,16 +210,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E1' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985171 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510D3 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -267,14 +238,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -314,16 +278,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E5' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985172 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510D4 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -349,14 +306,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -396,16 +346,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E3' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985173 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510D5 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -431,14 +374,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -478,16 +414,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E7' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985174 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510D6 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -513,14 +442,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -560,16 +482,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E6' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985175 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510D7 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -595,14 +510,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -642,16 +550,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E9' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985176 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510D8 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -677,14 +578,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -724,16 +618,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E8' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985177 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510D9 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -759,14 +646,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -806,16 +686,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E11' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985178 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510DA == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -841,14 +714,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -888,16 +754,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E10' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985179 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510DB == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -923,14 +782,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -970,16 +822,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E13' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985180 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510DC == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -1005,14 +850,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -1052,16 +890,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E12' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985181 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510DD == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -1087,14 +918,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -1134,16 +958,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E15' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985182 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510DE == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -1169,14 +986,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -1216,16 +1026,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E14' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402985183 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180510DF == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 0
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -1251,14 +1054,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 8
-           *  length                  = 8
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint8_T outValue = 0;
 
@@ -1298,16 +1094,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E16' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919633 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1339,14 +1128,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1388,16 +1170,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E17' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919634 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410D2 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1429,14 +1204,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1478,16 +1246,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E18' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919635 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410D3 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1519,14 +1280,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1568,16 +1322,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E19' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919636 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410D4 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1609,14 +1356,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1658,16 +1398,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E20' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919637 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410D5 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1699,14 +1432,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1748,16 +1474,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E21' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919638 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410D6 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1789,14 +1508,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1838,16 +1550,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E22' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919639 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410D7 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1879,14 +1584,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1928,16 +1626,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E23' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919640 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410D8 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -1969,14 +1660,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2018,16 +1702,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E24' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919641 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410D9 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2059,14 +1736,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2108,16 +1778,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E25' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919642 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410DA == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2149,14 +1812,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2198,16 +1854,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E26' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919643 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410DB == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2239,14 +1888,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2288,16 +1930,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E27' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919644 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410DC == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2329,14 +1964,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2378,16 +2006,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E28' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919645 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410DD == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2419,14 +2040,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2468,16 +2082,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E29' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919646 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410DE == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2509,14 +2116,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2558,16 +2158,9 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110E30' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((402919647 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180410DF == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
-          /* --------------- START Unpacking signal 0 ------------------
-           *  startBit                = 24
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 0 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2599,14 +2192,7 @@ void CANRcvFcn_BMU_step(void)
             }
           }
 
-          /* --------------- START Unpacking signal 1 ------------------
-           *  startBit                = 56
-           *  length                  = 32
-           *  desiredSignalByteLayout = BIGENDIAN
-           *  dataType                = UNSIGNED
-           *  factor                  = 1.0
-           *  offset                  = 0.0
-           * -----------------------------------------------------------------------*/
+          /* --------------- START Unpacking signal 1 ------------------*/
           {
             uint32_T outValue = 0;
 
@@ -2637,6 +2223,1356 @@ void CANRcvFcn_BMU_step(void)
               CANRcvFcn_BMU_B.ux180110E30_o2 = result;
             }
           }
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D1' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D1' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D1_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D1_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D2' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D2' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D2_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D2_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D3' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D3' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D3_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D3_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D4' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D4' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D4_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D4_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D5' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D5' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D5_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D5_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D6' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D6' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D6_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D6_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D7' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D7' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D7_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D7_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D8' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D8' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D8_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D8_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D9' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D9' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D9_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D9_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D10' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D10' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D10_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D10_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D11' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D11' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D11_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D11_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D12' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D12' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D12_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D12_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D13' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D13' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D13_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D13_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D14' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D14' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D14_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D14_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+        }
+      }
+    }
+  }
+
+  /* S-Function (scanunpack): '<S2>/0x180110D15' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+  {
+    /* S-Function (scanunpack): '<S2>/0x180110D15' */
+    if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
+      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+        {
+          /* --------------- START Unpacking signal 0 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[4]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D15_o1 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 1 ------------------*/
+          {
+            real_T outValue = 0;
+
+            {
+              uint8_T unpackedValue = 0;
+
+              {
+                uint8_T tempValue = (uint8_T) (0);
+
+                {
+                  tempValue = tempValue | (uint8_T)(CANMsg.Data[5]);
+                }
+
+                unpackedValue = tempValue;
+              }
+
+              outValue = (real_T) (unpackedValue);
+            }
+
+            {
+              real_T result = (real_T) outValue;
+              result = result + -40.0;
+              CANRcvFcn_BMU_B.ux180110D15_o2 = result;
+            }
+          }
+
+          /* --------------- START Unpacking signal 2 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 3 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 4 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
+
+          /* --------------- START Unpacking signal 5 ------------------*/
+          /*
+           * Signal is not connected or connected to terminator.
+           * No unpacking code generated.
+           */
         }
       }
     }
@@ -2811,6 +3747,306 @@ void CANRcvFcn_BMU_step(void)
   rtb_TmpSignalConversionAtSFunct[74] = (uint16_T)
     (CANRcvFcn_BMU_B.ux180110E30_o2 & 65535U);
 
+  /* DataTypeConversion: '<S2>/Data Type Conversion3' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D1_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion3'
+   */
+  rtb_TmpSignalConversionAtSFunct[75] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion4' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D1_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion4'
+   */
+  rtb_TmpSignalConversionAtSFunct[76] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion5' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D2_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion5'
+   */
+  rtb_TmpSignalConversionAtSFunct[77] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion6' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D2_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion6'
+   */
+  rtb_TmpSignalConversionAtSFunct[78] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion7' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D3_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion7'
+   */
+  rtb_TmpSignalConversionAtSFunct[79] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion8' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D3_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion8'
+   */
+  rtb_TmpSignalConversionAtSFunct[80] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion9' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D4_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion9'
+   */
+  rtb_TmpSignalConversionAtSFunct[81] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion10' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D4_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion10'
+   */
+  rtb_TmpSignalConversionAtSFunct[82] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion11' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D5_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion11'
+   */
+  rtb_TmpSignalConversionAtSFunct[83] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion12' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D5_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion12'
+   */
+  rtb_TmpSignalConversionAtSFunct[84] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion13' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D6_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion13'
+   */
+  rtb_TmpSignalConversionAtSFunct[85] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion14' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D6_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion14'
+   */
+  rtb_TmpSignalConversionAtSFunct[86] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion15' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D7_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion15'
+   */
+  rtb_TmpSignalConversionAtSFunct[87] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion16' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D7_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion16'
+   */
+  rtb_TmpSignalConversionAtSFunct[88] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion17' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D8_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion17'
+   */
+  rtb_TmpSignalConversionAtSFunct[89] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion18' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D8_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion18'
+   */
+  rtb_TmpSignalConversionAtSFunct[90] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion19' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D9_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion19'
+   */
+  rtb_TmpSignalConversionAtSFunct[91] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion20' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D9_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion20'
+   */
+  rtb_TmpSignalConversionAtSFunct[92] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion21' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D10_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion21'
+   */
+  rtb_TmpSignalConversionAtSFunct[93] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion22' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D10_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion22'
+   */
+  rtb_TmpSignalConversionAtSFunct[94] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion23' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D11_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion23'
+   */
+  rtb_TmpSignalConversionAtSFunct[95] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion24' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D11_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion24'
+   */
+  rtb_TmpSignalConversionAtSFunct[96] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion25' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D12_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion25'
+   */
+  rtb_TmpSignalConversionAtSFunct[97] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion26' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D12_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion26'
+   */
+  rtb_TmpSignalConversionAtSFunct[98] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion27' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D13_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion27'
+   */
+  rtb_TmpSignalConversionAtSFunct[99] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion28' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D13_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion28'
+   */
+  rtb_TmpSignalConversionAtSFunct[100] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion29' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D14_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion29'
+   */
+  rtb_TmpSignalConversionAtSFunct[101] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion30' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D14_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion30'
+   */
+  rtb_TmpSignalConversionAtSFunct[102] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion31' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D15_o1), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion31'
+   */
+  rtb_TmpSignalConversionAtSFunct[103] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
+  /* DataTypeConversion: '<S2>/Data Type Conversion32' */
+  tmp = fmod(floor(CANRcvFcn_BMU_B.ux180110D15_o2), 65536.0);
+
+  /* SignalConversion generated from: '<S1>/ SFunction ' incorporates:
+   *  Chart: '<Root>/Chart1'
+   *  DataTypeConversion: '<S2>/Data Type Conversion32'
+   */
+  rtb_TmpSignalConversionAtSFunct[104] = (uint16_T)(tmp < 0.0 ? (int32_T)
+    (uint16_T)-(int16_T)(uint16_T)-tmp : (int32_T)(uint16_T)tmp);
+
   /* Chart: '<Root>/Chart1' incorporates:
    *  Constant: '<Root>/index'
    *  Outport: '<Root>/modbusBuff'
@@ -2823,7 +4059,7 @@ void CANRcvFcn_BMU_step(void)
 
     /* Divide by zero handler */
   } else {
-    port_len = sizeof(uint32_T [75]) / port_len;
+    port_len = sizeof(uint32_T [105]) / port_len;
   }
 
   while (port_index < port_len) {
@@ -3072,6 +4308,96 @@ void CANRcvFcn_BMU_initialize(void)
    */
 
   /*-----------S-Function Block: <S2>/0x180110E30 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D1' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D1 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D2' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D2 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D3' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D3 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D4' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D4 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D5' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D5 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D6' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D6 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D7' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D7 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D8' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D8 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D9' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D9 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D10' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D10 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D11' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D11 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D12' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D12 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D13' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D13 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D14' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D14 -----------------*/
+
+  /* Start for S-Function (scanunpack): '<S2>/0x180110D15' incorporates:
+   *  Inport: '<Root>/CANMsg'
+   */
+
+  /*-----------S-Function Block: <S2>/0x180110D15 -----------------*/
 }
 
 /* Model terminate function */

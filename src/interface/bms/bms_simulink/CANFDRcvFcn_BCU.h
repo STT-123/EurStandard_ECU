@@ -7,9 +7,9 @@
  *
  * Code generated for Simulink model 'CANFDRcvFcn_BCU'.
  *
- * Model version                  : 7.5
+ * Model version                  : 7.10
  * Simulink Coder version         : 26.2 (R2026b) 22-May-2026
- * C/C++ source code generated on : Wed Nov 25 19:54:46 2026
+ * C/C++ source code generated on : Thu Dec  3 15:38:29 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: NXP->Cortex-M4
@@ -412,8 +412,8 @@ extern uint16_T BCU_TempMaxIdx;        /* '<S8>/Data Type Conversion44' */
 extern uint16_T BCU_TempMaxValue;      /* '<S1>/Data Type Conversion58' */
 extern uint16_T BCU_TempMinIdx;        /* '<S9>/Data Type Conversion45' */
 extern uint16_T BCU_TempMinValue;      /* '<S1>/Data Type Conversion59' */
-extern uint16_T BCU_TemperatureInBox;  /* '<S1>/Data Type Conversion14' */
-extern uint16_T BCU_TemperatureOutBox; /* '<S1>/Data Type Conversion38' */
+extern uint16_T BCU_TemperatureInBox;  /* '<S1>/Data Type Conversion56' */
+extern uint16_T BCU_TemperatureOutBox; /* '<S1>/Data Type Conversion14' */
 extern uint8_T BCU_TimeDay;            /* '<S1>/CAN FD Unpack' */
 extern uint8_T BCU_TimeHour;           /* '<S1>/CAN FD Unpack' */
 extern uint8_T BCU_TimeMinute;         /* '<S1>/CAN FD Unpack' */

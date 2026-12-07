@@ -1,11 +1,15 @@
 /*
+ * Sponsored License - for use in support of a program or activity
+ * sponsored by MathWorks.  Not for government, commercial or other
+ * non-sponsored organizational use.
+ *
  * File: CANFDRcvFcn_BCU_private.h
  *
  * Code generated for Simulink model 'CANFDRcvFcn_BCU'.
  *
- * Model version                  : 5.276
- * Simulink Coder version         : 25.2 (R2025b) 28-Jul-2025
- * C/C++ source code generated on : Thu May 28 14:44:39 2026
+ * Model version                  : 7.10
+ * Simulink Coder version         : 26.2 (R2026b) 22-May-2026
+ * C/C++ source code generated on : Thu Dec  3 15:38:29 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: NXP->Cortex-M4
@@ -66,7 +70,6 @@ preprocessor word size checks.
 // preprocessor word size checks.
 // #endif
 
-extern real_T rt_modd(real_T u0, real_T u1);
 extern void CANFDRcvFcn_BCU_SocProcess(uint16_T rtu_soc, uint16_T
   *rty_soc_process);
 

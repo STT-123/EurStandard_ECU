@@ -1,11 +1,15 @@
 /*
+ * Sponsored License - for use in support of a program or activity
+ * sponsored by MathWorks.  Not for government, commercial or other
+ * non-sponsored organizational use.
+ *
  * File: CANRcvFcn_BMU.h
  *
  * Code generated for Simulink model 'CANRcvFcn_BMU'.
  *
- * Model version                  : 5.11
- * Simulink Coder version         : 25.2 (R2025b) 28-Jul-2025
- * C/C++ source code generated on : Mon Dec 22 13:30:31 2025
+ * Model version                  : 7.4
+ * Simulink Coder version         : 26.2 (R2026b) 22-May-2026
+ * C/C++ source code generated on : Fri Dec  4 14:27:25 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: NXP->Cortex-M4
@@ -37,6 +41,96 @@
 
 /* Block signals (default storage) */
 typedef struct {
+  real_T ux180110D1_o1;                /* '<S2>/0x180110D1' */
+  real_T ux180110D1_o2;                /* '<S2>/0x180110D1' */
+  real_T ux180110D1_o3;                /* '<S2>/0x180110D1' */
+  real_T ux180110D1_o4;                /* '<S2>/0x180110D1' */
+  real_T ux180110D1_o5;                /* '<S2>/0x180110D1' */
+  real_T ux180110D1_o6;                /* '<S2>/0x180110D1' */
+  real_T ux180110D2_o1;                /* '<S2>/0x180110D2' */
+  real_T ux180110D2_o2;                /* '<S2>/0x180110D2' */
+  real_T ux180110D2_o3;                /* '<S2>/0x180110D2' */
+  real_T ux180110D2_o4;                /* '<S2>/0x180110D2' */
+  real_T ux180110D2_o5;                /* '<S2>/0x180110D2' */
+  real_T ux180110D2_o6;                /* '<S2>/0x180110D2' */
+  real_T ux180110D3_o1;                /* '<S2>/0x180110D3' */
+  real_T ux180110D3_o2;                /* '<S2>/0x180110D3' */
+  real_T ux180110D3_o3;                /* '<S2>/0x180110D3' */
+  real_T ux180110D3_o4;                /* '<S2>/0x180110D3' */
+  real_T ux180110D3_o5;                /* '<S2>/0x180110D3' */
+  real_T ux180110D3_o6;                /* '<S2>/0x180110D3' */
+  real_T ux180110D4_o1;                /* '<S2>/0x180110D4' */
+  real_T ux180110D4_o2;                /* '<S2>/0x180110D4' */
+  real_T ux180110D4_o3;                /* '<S2>/0x180110D4' */
+  real_T ux180110D4_o4;                /* '<S2>/0x180110D4' */
+  real_T ux180110D4_o5;                /* '<S2>/0x180110D4' */
+  real_T ux180110D4_o6;                /* '<S2>/0x180110D4' */
+  real_T ux180110D5_o1;                /* '<S2>/0x180110D5' */
+  real_T ux180110D5_o2;                /* '<S2>/0x180110D5' */
+  real_T ux180110D5_o3;                /* '<S2>/0x180110D5' */
+  real_T ux180110D5_o4;                /* '<S2>/0x180110D5' */
+  real_T ux180110D5_o5;                /* '<S2>/0x180110D5' */
+  real_T ux180110D5_o6;                /* '<S2>/0x180110D5' */
+  real_T ux180110D6_o1;                /* '<S2>/0x180110D6' */
+  real_T ux180110D6_o2;                /* '<S2>/0x180110D6' */
+  real_T ux180110D6_o3;                /* '<S2>/0x180110D6' */
+  real_T ux180110D6_o4;                /* '<S2>/0x180110D6' */
+  real_T ux180110D6_o5;                /* '<S2>/0x180110D6' */
+  real_T ux180110D6_o6;                /* '<S2>/0x180110D6' */
+  real_T ux180110D7_o1;                /* '<S2>/0x180110D7' */
+  real_T ux180110D7_o2;                /* '<S2>/0x180110D7' */
+  real_T ux180110D7_o3;                /* '<S2>/0x180110D7' */
+  real_T ux180110D7_o4;                /* '<S2>/0x180110D7' */
+  real_T ux180110D7_o5;                /* '<S2>/0x180110D7' */
+  real_T ux180110D7_o6;                /* '<S2>/0x180110D7' */
+  real_T ux180110D8_o1;                /* '<S2>/0x180110D8' */
+  real_T ux180110D8_o2;                /* '<S2>/0x180110D8' */
+  real_T ux180110D8_o3;                /* '<S2>/0x180110D8' */
+  real_T ux180110D8_o4;                /* '<S2>/0x180110D8' */
+  real_T ux180110D8_o5;                /* '<S2>/0x180110D8' */
+  real_T ux180110D8_o6;                /* '<S2>/0x180110D8' */
+  real_T ux180110D9_o1;                /* '<S2>/0x180110D9' */
+  real_T ux180110D9_o2;                /* '<S2>/0x180110D9' */
+  real_T ux180110D9_o3;                /* '<S2>/0x180110D9' */
+  real_T ux180110D9_o4;                /* '<S2>/0x180110D9' */
+  real_T ux180110D9_o5;                /* '<S2>/0x180110D9' */
+  real_T ux180110D9_o6;                /* '<S2>/0x180110D9' */
+  real_T ux180110D10_o1;               /* '<S2>/0x180110D10' */
+  real_T ux180110D10_o2;               /* '<S2>/0x180110D10' */
+  real_T ux180110D10_o3;               /* '<S2>/0x180110D10' */
+  real_T ux180110D10_o4;               /* '<S2>/0x180110D10' */
+  real_T ux180110D10_o5;               /* '<S2>/0x180110D10' */
+  real_T ux180110D10_o6;               /* '<S2>/0x180110D10' */
+  real_T ux180110D11_o1;               /* '<S2>/0x180110D11' */
+  real_T ux180110D11_o2;               /* '<S2>/0x180110D11' */
+  real_T ux180110D11_o3;               /* '<S2>/0x180110D11' */
+  real_T ux180110D11_o4;               /* '<S2>/0x180110D11' */
+  real_T ux180110D11_o5;               /* '<S2>/0x180110D11' */
+  real_T ux180110D11_o6;               /* '<S2>/0x180110D11' */
+  real_T ux180110D12_o1;               /* '<S2>/0x180110D12' */
+  real_T ux180110D12_o2;               /* '<S2>/0x180110D12' */
+  real_T ux180110D12_o3;               /* '<S2>/0x180110D12' */
+  real_T ux180110D12_o4;               /* '<S2>/0x180110D12' */
+  real_T ux180110D12_o5;               /* '<S2>/0x180110D12' */
+  real_T ux180110D12_o6;               /* '<S2>/0x180110D12' */
+  real_T ux180110D13_o1;               /* '<S2>/0x180110D13' */
+  real_T ux180110D13_o2;               /* '<S2>/0x180110D13' */
+  real_T ux180110D13_o3;               /* '<S2>/0x180110D13' */
+  real_T ux180110D13_o4;               /* '<S2>/0x180110D13' */
+  real_T ux180110D13_o5;               /* '<S2>/0x180110D13' */
+  real_T ux180110D13_o6;               /* '<S2>/0x180110D13' */
+  real_T ux180110D14_o1;               /* '<S2>/0x180110D14' */
+  real_T ux180110D14_o2;               /* '<S2>/0x180110D14' */
+  real_T ux180110D14_o3;               /* '<S2>/0x180110D14' */
+  real_T ux180110D14_o4;               /* '<S2>/0x180110D14' */
+  real_T ux180110D14_o5;               /* '<S2>/0x180110D14' */
+  real_T ux180110D14_o6;               /* '<S2>/0x180110D14' */
+  real_T ux180110D15_o1;               /* '<S2>/0x180110D15' */
+  real_T ux180110D15_o2;               /* '<S2>/0x180110D15' */
+  real_T ux180110D15_o3;               /* '<S2>/0x180110D15' */
+  real_T ux180110D15_o4;               /* '<S2>/0x180110D15' */
+  real_T ux180110D15_o5;               /* '<S2>/0x180110D15' */
+  real_T ux180110D15_o6;               /* '<S2>/0x180110D15' */
   uint32_T ux180110E16_o1;             /* '<S2>/0x180110E16' */
   uint32_T ux180110E16_o2;             /* '<S2>/0x180110E16' */
   uint32_T ux180110E17_o1;             /* '<S2>/0x180110E17' */
@@ -161,6 +255,36 @@ typedef struct {
   int_T ux180110E29_StatusPortID;      /* '<S2>/0x180110E29' */
   int_T ux180110E30_ModeSignalID;      /* '<S2>/0x180110E30' */
   int_T ux180110E30_StatusPortID;      /* '<S2>/0x180110E30' */
+  int_T ux180110D1_ModeSignalID;       /* '<S2>/0x180110D1' */
+  int_T ux180110D1_StatusPortID;       /* '<S2>/0x180110D1' */
+  int_T ux180110D2_ModeSignalID;       /* '<S2>/0x180110D2' */
+  int_T ux180110D2_StatusPortID;       /* '<S2>/0x180110D2' */
+  int_T ux180110D3_ModeSignalID;       /* '<S2>/0x180110D3' */
+  int_T ux180110D3_StatusPortID;       /* '<S2>/0x180110D3' */
+  int_T ux180110D4_ModeSignalID;       /* '<S2>/0x180110D4' */
+  int_T ux180110D4_StatusPortID;       /* '<S2>/0x180110D4' */
+  int_T ux180110D5_ModeSignalID;       /* '<S2>/0x180110D5' */
+  int_T ux180110D5_StatusPortID;       /* '<S2>/0x180110D5' */
+  int_T ux180110D6_ModeSignalID;       /* '<S2>/0x180110D6' */
+  int_T ux180110D6_StatusPortID;       /* '<S2>/0x180110D6' */
+  int_T ux180110D7_ModeSignalID;       /* '<S2>/0x180110D7' */
+  int_T ux180110D7_StatusPortID;       /* '<S2>/0x180110D7' */
+  int_T ux180110D8_ModeSignalID;       /* '<S2>/0x180110D8' */
+  int_T ux180110D8_StatusPortID;       /* '<S2>/0x180110D8' */
+  int_T ux180110D9_ModeSignalID;       /* '<S2>/0x180110D9' */
+  int_T ux180110D9_StatusPortID;       /* '<S2>/0x180110D9' */
+  int_T ux180110D10_ModeSignalID;      /* '<S2>/0x180110D10' */
+  int_T ux180110D10_StatusPortID;      /* '<S2>/0x180110D10' */
+  int_T ux180110D11_ModeSignalID;      /* '<S2>/0x180110D11' */
+  int_T ux180110D11_StatusPortID;      /* '<S2>/0x180110D11' */
+  int_T ux180110D12_ModeSignalID;      /* '<S2>/0x180110D12' */
+  int_T ux180110D12_StatusPortID;      /* '<S2>/0x180110D12' */
+  int_T ux180110D13_ModeSignalID;      /* '<S2>/0x180110D13' */
+  int_T ux180110D13_StatusPortID;      /* '<S2>/0x180110D13' */
+  int_T ux180110D14_ModeSignalID;      /* '<S2>/0x180110D14' */
+  int_T ux180110D14_StatusPortID;      /* '<S2>/0x180110D14' */
+  int_T ux180110D15_ModeSignalID;      /* '<S2>/0x180110D15' */
+  int_T ux180110D15_StatusPortID;      /* '<S2>/0x180110D15' */
 } DW_CANRcvFcn_BMU_T;
 
 /* Constant parameters (default storage) */
@@ -168,7 +292,7 @@ typedef struct {
   /* Computed Parameter: index_Value
    * Referenced by: '<Root>/index'
    */
-  uint32_T index_Value[75];
+  uint32_T index_Value[105];
 } ConstP_CANRcvFcn_BMU_T;
 
 /* Real-time Model Data Structure */

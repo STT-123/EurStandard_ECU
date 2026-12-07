@@ -7,9 +7,9 @@
  *
  * Code generated for Simulink model 'CANFDRcvFcn_BCU'.
  *
- * Model version                  : 7.5
+ * Model version                  : 7.10
  * Simulink Coder version         : 26.2 (R2026b) 22-May-2026
- * C/C++ source code generated on : Wed Nov 25 19:54:46 2026
+ * C/C++ source code generated on : Thu Dec  3 15:38:29 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: NXP->Cortex-M4
@@ -68,8 +68,8 @@ uint16_T BCU_TempMaxIdx;               /* '<S8>/Data Type Conversion44' */
 uint16_T BCU_TempMaxValue;             /* '<S1>/Data Type Conversion58' */
 uint16_T BCU_TempMinIdx;               /* '<S9>/Data Type Conversion45' */
 uint16_T BCU_TempMinValue;             /* '<S1>/Data Type Conversion59' */
-uint16_T BCU_TemperatureInBox;         /* '<S1>/Data Type Conversion14' */
-uint16_T BCU_TemperatureOutBox;        /* '<S1>/Data Type Conversion38' */
+uint16_T BCU_TemperatureInBox;         /* '<S1>/Data Type Conversion56' */
+uint16_T BCU_TemperatureOutBox;        /* '<S1>/Data Type Conversion14' */
 uint8_T BCU_TimeDay;                   /* '<S1>/CAN FD Unpack' */
 uint8_T BCU_TimeHour;                  /* '<S1>/CAN FD Unpack' */
 uint8_T BCU_TimeMinute;                /* '<S1>/CAN FD Unpack' */
@@ -6061,6 +6061,7 @@ void CANFDRcvFcn_BCU_step(void)
     (CANFDRcvFcn_BCU_ConstB.DataTypeConversion38 << 5));
   CANFDRcvFcn_BCU_SocProcess(CANFDRcvFcn_BCU_B.CANFDUnpack1_o22,
     &rtb_ShiftArithmetic3);
+  BCU_TemperatureInBox = (uint16_T)CANFDRcvFcn_BCU_B.CANFDUnpack2_o24;
   CANFDRcvFcn_BCU_DW.U32_to_F32_Power_float_value =
     CANFDRcvFcn_BCU_B.CANFDUnpack1_o21;// ����ת����
 
@@ -6478,7 +6479,6 @@ void CANFDRcvFcn_BCU_step(void)
     }
   }
 
-  BCU_TemperatureOutBox = (uint16_T)CANFDRcvFcn_BCU_B.AmbientTemp;
   u = fmodf(floorf(10.0F * CANFDRcvFcn_BCU_B.InWaterPressure), 65536.0F);
   Chiller_InletPressure = (uint16_T)(u < 0.0F ? (int32_T)(uint16_T)-(int16_T)
     (uint16_T)-u : (int32_T)(uint16_T)u);
@@ -6797,7 +6797,7 @@ void CANFDRcvFcn_BCU_step(void)
     }
   }
 
-  BCU_TemperatureInBox = (uint16_T)CANFDRcvFcn_BCU_B.CANFDUnpack2_o18;
+  BCU_TemperatureOutBox = (uint16_T)CANFDRcvFcn_BCU_B.CANFDUnpack2_o18;
 
   {
     /* S-Function (scanfdunpack): '<S1>/CAN FD Unpack11' */
@@ -7784,8 +7784,7 @@ void CANFDRcvFcn_BCU_step(void)
     CANFDRcvFcn_BCU_B.CANFDUnpack2_o25;
   rtb_TmpSignalConversionAtSFunct[428] = (uint16_T)
     CANFDRcvFcn_BCU_B.CANFDUnpack2_o26;
-  rtb_TmpSignalConversionAtSFunct[429] = (uint16_T)
-    CANFDRcvFcn_BCU_B.CANFDUnpack2_o24;
+  rtb_TmpSignalConversionAtSFunct[429] = BCU_TemperatureInBox;
   u = fmodf(floorf(10.0F * CANFDRcvFcn_BCU_B.CANFDUnpack1_o31), 65536.0F);
   rtb_TmpSignalConversionAtSFunct[430] = (uint16_T)(u < 0.0F ? (int32_T)
     (uint16_T)-(int16_T)(uint16_T)-u : (int32_T)(uint16_T)u);
@@ -7833,7 +7832,7 @@ void CANFDRcvFcn_BCU_step(void)
                     (int32_T)(uint16_T)tmp));
   rtb_TmpSignalConversionAtSFunct[455] = CANFDRcvFcn_BCU_B.CANFDUnpack2_o5;
   rtb_TmpSignalConversionAtSFunct[456] = CANFDRcvFcn_BCU_B.CANFDUnpack2_o8;
-  rtb_TmpSignalConversionAtSFunct[457] = BCU_TemperatureOutBox;
+  rtb_TmpSignalConversionAtSFunct[457] = (uint16_T)CANFDRcvFcn_BCU_B.AmbientTemp;
   rtb_TmpSignalConversionAtSFunct[458] = Chiller_Fault;
   rtb_TmpSignalConversionAtSFunct[459] = Chiller_InletPressure;
   rtb_TmpSignalConversionAtSFunct[460] = Chiller_TempInlet;
@@ -7857,47 +7856,47 @@ void CANFDRcvFcn_BCU_step(void)
   rtb_TmpSignalConversionAtSFunct[473] = (uint16_T)((uint32_T)
     (CANFDRcvFcn_BCU_B.DCDC_Ver_Major << 8) | CANFDRcvFcn_BCU_B.DCDC_Ver_Minor);
   rtb_TmpSignalConversionAtSFunct[474] = BCU_TemperatureOutBox;
-  rtb_TmpSignalConversionAtSFunct[475] = BCU_TemperatureInBox;
-  rtb_TmpSignalConversionAtSFunct[476] = BCU_BatteryStatus;
-  rtb_TmpSignalConversionAtSFunct[477] = (uint16_T)((uint16_T)((uint16_T)
+  rtb_TmpSignalConversionAtSFunct[475] = BCU_BatteryStatus;
+  rtb_TmpSignalConversionAtSFunct[476] = (uint16_T)((uint16_T)((uint16_T)
     (CANFDRcvFcn_BCU_B.CANFDUnpack1_o1 << 2) | CANFDRcvFcn_BCU_B.CANFDUnpack1_o2)
     | (uint16_T)(CANFDRcvFcn_BCU_B.CANFDUnpack1_o3 << 4));
-  rtb_TmpSignalConversionAtSFunct[478] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o1;
-  rtb_TmpSignalConversionAtSFunct[479] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o2;
-  rtb_TmpSignalConversionAtSFunct[480] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o3;
-  rtb_TmpSignalConversionAtSFunct[481] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o4;
-  rtb_TmpSignalConversionAtSFunct[482] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o5;
-  rtb_TmpSignalConversionAtSFunct[483] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o6;
-  rtb_TmpSignalConversionAtSFunct[484] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o7;
-  rtb_TmpSignalConversionAtSFunct[485] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o8;
-  rtb_TmpSignalConversionAtSFunct[486] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o9;
-  rtb_TmpSignalConversionAtSFunct[487] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o10;
-  rtb_TmpSignalConversionAtSFunct[488] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o11;
-  rtb_TmpSignalConversionAtSFunct[489] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o12;
-  rtb_TmpSignalConversionAtSFunct[490] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o13;
-  rtb_TmpSignalConversionAtSFunct[491] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o14;
-  rtb_TmpSignalConversionAtSFunct[492] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o15;
-  rtb_TmpSignalConversionAtSFunct[493] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o16;
-  rtb_TmpSignalConversionAtSFunct[494] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o17;
-  rtb_TmpSignalConversionAtSFunct[495] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o18;
-  rtb_TmpSignalConversionAtSFunct[496] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o19;
-  rtb_TmpSignalConversionAtSFunct[497] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o20;
-  rtb_TmpSignalConversionAtSFunct[498] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o21;
-  rtb_TmpSignalConversionAtSFunct[499] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o22;
-  rtb_TmpSignalConversionAtSFunct[500] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o23;
-  rtb_TmpSignalConversionAtSFunct[501] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o24;
-  rtb_TmpSignalConversionAtSFunct[502] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o25;
-  rtb_TmpSignalConversionAtSFunct[503] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o26;
-  rtb_TmpSignalConversionAtSFunct[504] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o27;
-  rtb_TmpSignalConversionAtSFunct[505] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o28;
-  rtb_TmpSignalConversionAtSFunct[506] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o29;
-  rtb_TmpSignalConversionAtSFunct[507] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o30;
-  rtb_TmpSignalConversionAtSFunct[508] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o31;
-  rtb_TmpSignalConversionAtSFunct[509] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o32;
-  rtb_TmpSignalConversionAtSFunct[510] = CANFDRcvFcn_BCU_B.CANFDUnpack_o25;
-  rtb_TmpSignalConversionAtSFunct[511] = CANFDRcvFcn_BCU_B.CANFDUnpack_o26;
-  rtb_TmpSignalConversionAtSFunct[512] = BCU_BMUConnErrNum;
-  rtb_TmpSignalConversionAtSFunct[513] = CANFDRcvFcn_BCU_B.CANFDUnpack1_o10;
+  rtb_TmpSignalConversionAtSFunct[477] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o1;
+  rtb_TmpSignalConversionAtSFunct[478] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o2;
+  rtb_TmpSignalConversionAtSFunct[479] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o3;
+  rtb_TmpSignalConversionAtSFunct[480] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o4;
+  rtb_TmpSignalConversionAtSFunct[481] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o5;
+  rtb_TmpSignalConversionAtSFunct[482] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o6;
+  rtb_TmpSignalConversionAtSFunct[483] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o7;
+  rtb_TmpSignalConversionAtSFunct[484] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o8;
+  rtb_TmpSignalConversionAtSFunct[485] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o9;
+  rtb_TmpSignalConversionAtSFunct[486] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o10;
+  rtb_TmpSignalConversionAtSFunct[487] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o11;
+  rtb_TmpSignalConversionAtSFunct[488] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o12;
+  rtb_TmpSignalConversionAtSFunct[489] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o13;
+  rtb_TmpSignalConversionAtSFunct[490] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o14;
+  rtb_TmpSignalConversionAtSFunct[491] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o15;
+  rtb_TmpSignalConversionAtSFunct[492] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o16;
+  rtb_TmpSignalConversionAtSFunct[493] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o17;
+  rtb_TmpSignalConversionAtSFunct[494] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o18;
+  rtb_TmpSignalConversionAtSFunct[495] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o19;
+  rtb_TmpSignalConversionAtSFunct[496] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o20;
+  rtb_TmpSignalConversionAtSFunct[497] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o21;
+  rtb_TmpSignalConversionAtSFunct[498] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o22;
+  rtb_TmpSignalConversionAtSFunct[499] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o23;
+  rtb_TmpSignalConversionAtSFunct[500] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o24;
+  rtb_TmpSignalConversionAtSFunct[501] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o25;
+  rtb_TmpSignalConversionAtSFunct[502] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o26;
+  rtb_TmpSignalConversionAtSFunct[503] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o27;
+  rtb_TmpSignalConversionAtSFunct[504] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o28;
+  rtb_TmpSignalConversionAtSFunct[505] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o29;
+  rtb_TmpSignalConversionAtSFunct[506] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o30;
+  rtb_TmpSignalConversionAtSFunct[507] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o31;
+  rtb_TmpSignalConversionAtSFunct[508] = CANFDRcvFcn_BCU_B.CANFDUnpack11_o32;
+  rtb_TmpSignalConversionAtSFunct[509] = CANFDRcvFcn_BCU_B.CANFDUnpack_o25;
+  rtb_TmpSignalConversionAtSFunct[510] = CANFDRcvFcn_BCU_B.CANFDUnpack_o26;
+  rtb_TmpSignalConversionAtSFunct[511] = BCU_BMUConnErrNum;
+  rtb_TmpSignalConversionAtSFunct[512] = CANFDRcvFcn_BCU_B.CANFDUnpack1_o10;
+  rtb_TmpSignalConversionAtSFunct[513] = BCU_TemperatureInBox;
   rtb_DataTypeConversion40 = 0U;
   port_index = 0U;
   port_len = sizeof(uint32_T);
