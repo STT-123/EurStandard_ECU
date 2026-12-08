@@ -7,9 +7,9 @@
  *
  * Code generated for Simulink model 'CANRcvFcn_BMU'.
  *
- * Model version                  : 7.4
+ * Model version                  : 7.5
  * Simulink Coder version         : 26.2 (R2026b) 22-May-2026
- * C/C++ source code generated on : Fri Dec  4 14:27:25 2026
+ * C/C++ source code generated on : Mon Dec  7 17:12:05 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: NXP->Cortex-M4
@@ -2324,7 +2324,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D2' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310D2 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -2414,7 +2414,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D3' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310D3 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -2504,7 +2504,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D4' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310D4 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -2594,7 +2594,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D5' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310D5 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -2684,7 +2684,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D6' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310D6 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -2774,7 +2774,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D7' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310D7 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -2864,7 +2864,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D8' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310D8 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -2954,7 +2954,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D9' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310D9 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -3044,7 +3044,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D10' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310DA == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -3134,7 +3134,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D11' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310DB == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -3224,7 +3224,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D12' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310DC == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -3314,7 +3314,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D13' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310DD == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -3404,7 +3404,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D14' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310DE == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {
@@ -3494,7 +3494,7 @@ void CANRcvFcn_BMU_step(void)
   {
     /* S-Function (scanunpack): '<S2>/0x180110D15' */
     if ((8 == CANMsg.Length) && (CANMsg.ID != INVALID_CAN_ID) ) {
-      if ((0x180310D1 == CANMsg.ID) && (1U == CANMsg.Extended) ) {
+      if ((0x180310DF == CANMsg.ID) && (1U == CANMsg.Extended) ) {
         {
           /* --------------- START Unpacking signal 0 ------------------*/
           {

@@ -7,9 +7,9 @@
  *
  * Code generated for Simulink model 'CANFDRcvFcn_BCU'.
  *
- * Model version                  : 7.10
+ * Model version                  : 7.11
  * Simulink Coder version         : 26.2 (R2026b) 22-May-2026
- * C/C++ source code generated on : Thu Dec  3 15:38:29 2026
+ * C/C++ source code generated on : Mon Dec  7 18:06:07 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: NXP->Cortex-M4
@@ -1134,7 +1134,17 @@ void CANFDRcvFcn_BCU_step(void)
     }
   }
 
-  tmp_1 = fmodf(floorf(10.0F * CANFDRcvFcn_BCU_B.CANFDUnpack1_o6), 65536.0F);
+  u = 10.0F * CANFDRcvFcn_BCU_B.CANFDUnpack1_o6;
+  v = fabsf(u);
+  if (v < 8.388608E+6F) {
+    if (v >= 0.5F) {
+      u = floorf(u + 0.5F);
+    } else {
+      u = 0.0F;
+    }
+  }
+
+  tmp_1 = fmodf(u, 65536.0F);
   BCU_Curr = (uint16_T)(tmp_1 < 0.0F ? (int32_T)(uint16_T)-(int16_T)(uint16_T)
                         -tmp_1 : (int32_T)(uint16_T)tmp_1);
   CANFDRcvFcn_BCU_DW.U32_to_Folat_Curr_float_value =
